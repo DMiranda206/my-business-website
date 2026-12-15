@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<header>
+  <link rel="stylesheet" href="style.css">
+  <h1>Cafe Supreme</h1>   
+  <nav>                  
+    <a href="index.html">Home</a> |    
+    <a href="about.html">About</a> |   
+    <a href="contact.html">Contact</a>|
+    <a href="Discussion.html">Discussion</a>
+  </nav>
+</header>
+<!-- ===== Disqus Comment Section ===== -->
+<div id="disqus_thread"></div> <!-- Where comments will appear -->
+
+<script>
+  // Configure Disqus page settings
+  var disqus_config = function () {
+    this.page.url = window.location.href;   // Current page URL
+    this.page.identifier = document.title;  // Unique ID per page
+  };
+
+  // Load the Disqus script dynamically
+  (function() {
+    var d = document, s = d.createElement('script');
+    s.src = 'https://CafeSupreme.disqus.com/embed.js'; 
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+  })();
+</script>
+
+<noscript>Please enable JavaScript to view comments powered by Disqus.</noscript>
+
+<!-- Two-pane Flexbox Layout -->
+<div class="container">
+  <div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <h1>Welcome to My Business</h1>
+    <p>This section displays your main content using modern Flexbox layout.</p>
+  </div>
+</div>
+
+<!-- Embedding a YouTube Video -->
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/ScMzIvxBSi4"
+  title="YouTube video player"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+<!-- Flexbox Layout with Embedded Map -->
+<div class="container">
+  <div class="info">
+    <h2>Our Location</h2>
+    <p>Visit us at 123 Main Street, Philadelphia, PA.</p>
+  </div>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!..."
+      width="400"
+      height="300"
+      style="border:0;"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+</div>

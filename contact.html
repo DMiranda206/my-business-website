@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<header>
+  <link rel="stylesheet" href="style.css">
+  <h1>Cafe Supreme</h1>   
+  <nav>                  
+    <a href="index.html">Home</a> |    
+    <a href="about.html">About</a> |   
+    <a href="contact.html">Contact</a> |
+    <a href="menu.html">Menu</a>
+  </nav>
+</header>
+    <main>
+    <h2>Contact Us</h2>
+         <p>Email: <a href="WeAreCafeSupreme@CafeSupreme.com">WeAreCafeSupreme@CafeSupreme.com</a></p>
+         <p>Phone: <a href="tel:+12155550123">+1 (215) 555-0123</a></p>
+        <p>Find us here: <a href="https://www.google.com/maps">Google Maps</a></p>
+    </main>
+</html>
+<main>
+  <h2>Business Hours</h2>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Day</th>
+        <th scope="col">Opening Hours</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday - Friday</td>
+        <td>8:00 AM – 5:00 PM</td>
+      </tr>
+      <tr>
+        <td>Saturday</td>
+        <td>11:00 AM – 3:00 PM</td>
+      </tr>
+      <tr>
+        <td>Sunday</td>
+        <td>Closed</td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+
+  <div class="info">
+    <h2>Our Main Franchise Location</h2>
+    <p>Visit us at 123 Main Street, Philadelphia, PA.</p>
+  </div>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps/place/Caffeine+Supreme/@35.377476,-119.3280556,11z/data=!4m10!1m2!2m1!1scafe+supreme!3m6!1s0x80ea69f331954619:0x446402ddcb800bfa!8m2!3d35.377476!4d-119.023185!15sCgxjYWZlIHN1cHJlbWVaDiIMY2FmZSBzdXByZW1lkgELY29mZmVlX3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTkNOMWwyY1RsQlJSQULgAQD6AQQIABA8!16s%2Fg%2F1thkxl45?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
+      width="400" height="300" style="border:0;" allowfullscreen loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+  <!-- Simple JavaScript Validation Example -->
+<form id="contactForm">
+  <h2>Contact and Order Form</h2>
+
+  <!-- Email input -->
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="example@email.com" required>
+  <br><br>
+
+  <!-- Phone input -->
+  <label for="phone">Phone:</label>
+  <input type="tel" id="phone" name="phone" placeholder="Enter 10 digits" required>
+  <br><br>
+
+<!-- JavaScript Section -->
+<script>
+  // Access the form using its ID
+  const form = document.getElementById("contactForm");
+
+  // Add an event listener that runs when the form is submitted
+  form.addEventListener("submit", function(event) {
+
+    // Get the user-entered values from the form fields
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+
+    // === Custom Email Check ===
+    // indexOf("@") checks if '@' exists; returns -1 if not found
+    if (!email.includes("@")) {
+      alert("Please enter a valid email address (must contain '@').");
+      event.preventDefault(); // Stops the form from being submitted
+      return; // Exit the function early
+    }
+
+    // === Custom Phone Check ===
+    // Ensures the phone number has exactly 10 digits
+    if (phone.length !== 10 || isNaN(phone)) {
+      alert("Phone number must contain exactly 10 digits (numbers only).");
+      event.preventDefault(); // Prevent submission
+      return;
+    }
+
+    // If all checks pass, show success message (optional)
+    alert("Form successfully submitted!");
+  });
+</script>
+
+  <!-- Radio buttons -->
+  <p>Choose your account type:</p>
+  <input type="radio" id="basic" name="plan" value="Basic">
+  <label for="basic">Basic</label>
+  <input type="radio" id="priority" name="plan" value="Priority">
+  <label for="priority">Priority</label>
+  <input type="radio" id="express" name="plan" value="Express">
+  <label for="express">Express</label>
+  <br><br>
+
+  <!-- Checkboxes -->
+  <p>Select extras:</p>
+  <input type="checkbox" id="newsletter" name="extras" value="Newsletter">
+  <label for="newsletter">Newsletters</label>
+  <input type="checkbox" id="updates" name="extras" value="Updates">
+  <label for="updates">Updates</label>
+  <br><br>
+
+  <!-- Dropdown -->
+  <label for="county">Counties:</label>
+  <select id="county" name="county">
+    <option value="d">Downington</option>
+    <option value="ps">Preston Ave</option>
+    <option value="cs">Central St</option>
+    <option value="other">Other</option>
+  </select>
+  <br><br>
+
+  <!-- Submit -->
+  <button type="submit">Submit</button>
+</form>
+
+<footer>
+  <p>&copy; 2026 Cafe Supreme</p>
+</footer>
+
